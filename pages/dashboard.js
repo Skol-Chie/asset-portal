@@ -1,7 +1,14 @@
+
 import React from 'react';
 import Head from 'next/head';
+import { useRouter } from 'next/router';
+
 
 export default function Dashboard() {
+  const router = useRouter();
+  const handleLogout = () => {
+    router.push('/');
+  };
   return (
     <>
       <Head>
@@ -46,7 +53,7 @@ export default function Dashboard() {
             <div style={{ marginBottom: 8 }}><a href="#" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>Settings</a></div>
           </nav>
           <div style={{ position: 'absolute', bottom: 32, left: 0, width: '100%', display: 'flex', justifyContent: 'center' }}>
-            <button style={{ background: '#fff', color: '#0a3576', border: 'none', borderRadius: 6, padding: '10px 0', fontWeight: 600, width: '80%', fontSize: 15, boxShadow: '0 1px 4px rgba(0,0,0,0.07)', cursor: 'pointer' }}>Logout</button>
+            <button onClick={handleLogout} style={{ background: '#fff', color: '#0a3576', border: 'none', borderRadius: 6, padding: '10px 0', fontWeight: 600, width: '80%', fontSize: 15, boxShadow: '0 1px 4px rgba(0,0,0,0.07)', cursor: 'pointer' }}>Logout</button>
           </div>
         </aside>
         <main style={{ flex: 1, background: '#fff', borderRadius: 16, margin: 32, marginLeft: 0, padding: 32, boxShadow: '0 2px 16px rgba(0,0,0,0.07)' }}>
