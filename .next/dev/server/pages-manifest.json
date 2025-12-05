@@ -2,6 +2,6 @@
   "/": "pages/index.js",
   "/_app": "pages/_app.js",
   "/_document": "pages/_document.js",
-  "/calendar": "pages/calendar.js",
-  "/signin": "pages/signin.js"
+  "/signin": "pages/signin.js",
+  "/signup": "pages/signup.js"
 }
