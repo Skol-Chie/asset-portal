@@ -35,7 +35,7 @@ export default function Home() {
         fontFamily: 'Inter, sans-serif',
       }}>
         <img
-          src="public\anchor-university.jpg"
+          src="/anchor-university.jpg"
           alt="Anchor University"
           style={{
             position: 'absolute',
