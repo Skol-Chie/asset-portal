@@ -108,3 +108,19 @@ See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-comp
 [00:28:30.281] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
 See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
 [01:12:03.189] Server  LOG      ✓ Compiled in 1434ms
+[01:20:56.225] Server  LOG      ✓ Compiled in 261ms
+[01:20:57.278] Browser LOG     Refreshing page data due to server-side change
+[01:20:57.278] Browser ERROR   uncaughtError: ReferenceError: useRouter is not defined
+[01:20:57.278] Browser ERROR   uncaughtError: ReferenceError: useRouter is not defined
+[01:20:57.278] Browser ERROR   The above error occurred in the <Dashboard> component:
+
+    at Dashboard (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__804a5e74._.js?id=%255Bproject%255D%252Fpages%252Fdashboard.js+%255Bclient%255D+%2528ecmascript%2529:15:20)
+    at App (http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0a279d5._.js:2140:1)
+    at PathnameContextProviderAdapter (http://localhost:3000/_next/static/chunks/node_modules_next_dist_shared_lib_82dc2e9d._.js:5052:43)
+    at PagesDevOverlayErrorBoundary (http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0a279d5._.js:1142:9)
+    at PagesDevOverlayBridge (http://localhost:3000/_next/static/chunks/node_modules_next_dist_b0a279d5._.js:1919:34)
+    at Container (http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_d0aa886c._.js:3041:1)
+    at AppContainer (http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_d0aa886c._.js:3140:25)
+    at Root (http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_d0aa886c._.js:3348:17)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, PagesDevOverlayErrorBoundary.

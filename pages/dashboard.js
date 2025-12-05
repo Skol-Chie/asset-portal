@@ -1,7 +1,6 @@
 
-import React from 'react';
-import Head from 'next/head';
-import { useRouter } from 'next/router';
+
+import Link from 'next/link';
 
 
 export default function Dashboard() {
@@ -49,7 +48,11 @@ export default function Dashboard() {
             <div style={{ marginBottom: 8 }}><a href="/assets" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>View Assets</a></div>
             <div style={{ marginBottom: 8 }}><a href="/calendar" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>Calendar</a></div>
             <div style={{ marginBottom: 8 }}><a href="#" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>Take Action</a></div>
-            <div style={{ marginBottom: 8 }}><a href="#" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>History</a></div>
+            <div style={{ marginBottom: 8 }}>
+              <Link href="/history" passHref legacyBehavior>
+                <a style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>History</a>
+              </Link>
+            </div>
             <div style={{ marginBottom: 8 }}><a href="#" style={{ color: '#fff', textDecoration: 'none', paddingLeft: 32, display: 'block', height: 40, lineHeight: '40px', borderRadius: 6, fontSize: 15 }}>Settings</a></div>
           </nav>
           <div style={{ position: 'absolute', bottom: 32, left: 0, width: '100%', display: 'flex', justifyContent: 'center' }}>
