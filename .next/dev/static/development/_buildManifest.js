@@ -29,6 +29,7 @@ self.__BUILD_MANIFEST = {
     "/action",
     "/calendar",
     "/dashboard",
+    "/history",
     "/signin",
     "/signup"
   ]

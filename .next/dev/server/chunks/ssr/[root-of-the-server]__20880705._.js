@@ -37,10 +37,8 @@ __turbopack_context__.s([
     ()=>Dashboard
 ]);
 var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
-var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$head$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/head.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/link.js [ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$router$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/router.js [ssr] (ecmascript)");
-;
 ;
 ;
 ;
@@ -51,7 +49,7 @@ function Dashboard() {
     };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["Fragment"], {
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$head$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(Head, {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("link", {
                         href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
@@ -244,23 +242,31 @@ function Dashboard() {
                                         style: {
                                             marginBottom: 8
                                         },
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
-                                            href: "#",
-                                            style: {
-                                                color: '#fff',
-                                                textDecoration: 'none',
-                                                paddingLeft: 32,
-                                                display: 'block',
-                                                height: 40,
-                                                lineHeight: '40px',
-                                                borderRadius: 6,
-                                                fontSize: 15
-                                            },
-                                            children: "History"
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                            href: "/history",
+                                            passHref: true,
+                                            legacyBehavior: true,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                                                style: {
+                                                    color: '#fff',
+                                                    textDecoration: 'none',
+                                                    paddingLeft: 32,
+                                                    display: 'block',
+                                                    height: 40,
+                                                    lineHeight: '40px',
+                                                    borderRadius: 6,
+                                                    fontSize: 15
+                                                },
+                                                children: "History"
+                                            }, void 0, false, {
+                                                fileName: "[project]/pages/dashboard.js",
+                                                lineNumber: 54,
+                                                columnNumber: 17
+                                            }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/pages/dashboard.js",
-                                            lineNumber: 52,
-                                            columnNumber: 46
+                                            lineNumber: 53,
+                                            columnNumber: 15
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/pages/dashboard.js",
@@ -286,12 +292,12 @@ function Dashboard() {
                                             children: "Settings"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/dashboard.js",
-                                            lineNumber: 53,
+                                            lineNumber: 57,
                                             columnNumber: 46
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 53,
+                                        lineNumber: 57,
                                         columnNumber: 13
                                     }, this)
                                 ]
@@ -326,12 +332,12 @@ function Dashboard() {
                                     children: "Logout"
                                 }, void 0, false, {
                                     fileName: "[project]/pages/dashboard.js",
-                                    lineNumber: 56,
+                                    lineNumber: 60,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/pages/dashboard.js",
-                                lineNumber: 55,
+                                lineNumber: 59,
                                 columnNumber: 11
                             }, this)
                         ]
@@ -362,7 +368,7 @@ function Dashboard() {
                                 children: "Dashboard"
                             }, void 0, false, {
                                 fileName: "[project]/pages/dashboard.js",
-                                lineNumber: 60,
+                                lineNumber: 64,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -397,14 +403,14 @@ function Dashboard() {
                                                         children: "🗂️"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 63,
+                                                        lineNumber: 67,
                                                         columnNumber: 97
                                                     }, this),
                                                     " Total Assets"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 63,
+                                                lineNumber: 67,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -416,7 +422,7 @@ function Dashboard() {
                                                 children: "126"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 64,
+                                                lineNumber: 68,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -429,13 +435,13 @@ function Dashboard() {
                                                 children: "+12%"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 65,
+                                                lineNumber: 69,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 62,
+                                        lineNumber: 66,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -463,14 +469,14 @@ function Dashboard() {
                                                         children: "✅"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 68,
+                                                        lineNumber: 72,
                                                         columnNumber: 97
                                                     }, this),
                                                     " Active Assets"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 68,
+                                                lineNumber: 72,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -482,7 +488,7 @@ function Dashboard() {
                                                 children: "118"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 69,
+                                                lineNumber: 73,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -495,13 +501,13 @@ function Dashboard() {
                                                 children: "+5%"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 70,
+                                                lineNumber: 74,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 67,
+                                        lineNumber: 71,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -529,14 +535,14 @@ function Dashboard() {
                                                         children: "⚠️"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 73,
+                                                        lineNumber: 77,
                                                         columnNumber: 97
                                                     }, this),
                                                     " Maintenance Due"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 73,
+                                                lineNumber: 77,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -548,7 +554,7 @@ function Dashboard() {
                                                 children: "8"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 74,
+                                                lineNumber: 78,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -561,13 +567,13 @@ function Dashboard() {
                                                 children: "-2%"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 75,
+                                                lineNumber: 79,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 72,
+                                        lineNumber: 76,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -595,14 +601,14 @@ function Dashboard() {
                                                         children: "📈"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 78,
+                                                        lineNumber: 82,
                                                         columnNumber: 97
                                                     }, this),
                                                     " Total Value"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 78,
+                                                lineNumber: 82,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -614,7 +620,7 @@ function Dashboard() {
                                                 children: "$45.8K"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 79,
+                                                lineNumber: 83,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -627,19 +633,19 @@ function Dashboard() {
                                                 children: "+8%"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 80,
+                                                lineNumber: 84,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 77,
+                                        lineNumber: 81,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/pages/dashboard.js",
-                                lineNumber: 61,
+                                lineNumber: 65,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -668,7 +674,7 @@ function Dashboard() {
                                                 children: "Assets by Category"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 85,
+                                                lineNumber: 89,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
@@ -682,13 +688,13 @@ function Dashboard() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 86,
+                                                lineNumber: 90,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 84,
+                                        lineNumber: 88,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -711,7 +717,7 @@ function Dashboard() {
                                                 children: "Assets by Department"
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 89,
+                                                lineNumber: 93,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
@@ -725,19 +731,19 @@ function Dashboard() {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 90,
+                                                lineNumber: 94,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 88,
+                                        lineNumber: 92,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/pages/dashboard.js",
-                                lineNumber: 83,
+                                lineNumber: 87,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -755,7 +761,7 @@ function Dashboard() {
                                         children: "Recent Activity"
                                     }, void 0, false, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 94,
+                                        lineNumber: 98,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
@@ -780,7 +786,7 @@ function Dashboard() {
                                                         children: "Asset #10 1 registered"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 97,
+                                                        lineNumber: 101,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
@@ -794,44 +800,6 @@ function Dashboard() {
                                                             fontSize: 13
                                                         },
                                                         children: "Completed"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 98,
-                                                        columnNumber: 17
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 96,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
-                                                style: {
-                                                    display: 'flex',
-                                                    alignItems: 'center',
-                                                    borderBottom: '1px solid #e3e8ee',
-                                                    padding: '18px 24px',
-                                                    fontSize: 15
-                                                },
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                                        children: "Asset #10 2 registered"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 101,
-                                                        columnNumber: 17
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                                        style: {
-                                                            marginLeft: 'auto',
-                                                            color: '#f04438',
-                                                            background: '#fde7e7',
-                                                            borderRadius: 6,
-                                                            padding: '2px 12px',
-                                                            fontWeight: 600,
-                                                            fontSize: 13
-                                                        },
-                                                        children: "Declined"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
                                                         lineNumber: 102,
@@ -853,7 +821,7 @@ function Dashboard() {
                                                 },
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
-                                                        children: "Asset #10 3 registered"
+                                                        children: "Asset #10 2 registered"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
                                                         lineNumber: 105,
@@ -862,14 +830,14 @@ function Dashboard() {
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
                                                         style: {
                                                             marginLeft: 'auto',
-                                                            color: '#f79009',
-                                                            background: '#fffbe6',
+                                                            color: '#f04438',
+                                                            background: '#fde7e7',
                                                             borderRadius: 6,
                                                             padding: '2px 12px',
                                                             fontWeight: 600,
                                                             fontSize: 13
                                                         },
-                                                        children: "Pending"
+                                                        children: "Declined"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
                                                         lineNumber: 106,
@@ -885,6 +853,44 @@ function Dashboard() {
                                                 style: {
                                                     display: 'flex',
                                                     alignItems: 'center',
+                                                    borderBottom: '1px solid #e3e8ee',
+                                                    padding: '18px 24px',
+                                                    fontSize: 15
+                                                },
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                        children: "Asset #10 3 registered"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/pages/dashboard.js",
+                                                        lineNumber: 109,
+                                                        columnNumber: 17
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                        style: {
+                                                            marginLeft: 'auto',
+                                                            color: '#f79009',
+                                                            background: '#fffbe6',
+                                                            borderRadius: 6,
+                                                            padding: '2px 12px',
+                                                            fontWeight: 600,
+                                                            fontSize: 13
+                                                        },
+                                                        children: "Pending"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/pages/dashboard.js",
+                                                        lineNumber: 110,
+                                                        columnNumber: 17
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/pages/dashboard.js",
+                                                lineNumber: 108,
+                                                columnNumber: 15
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                style: {
+                                                    display: 'flex',
+                                                    alignItems: 'center',
                                                     padding: '18px 24px',
                                                     fontSize: 15
                                                 },
@@ -893,7 +899,7 @@ function Dashboard() {
                                                         children: "Asset #10 4 registered"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 109,
+                                                        lineNumber: 113,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
@@ -909,31 +915,31 @@ function Dashboard() {
                                                         children: "Completed"
                                                     }, void 0, false, {
                                                         fileName: "[project]/pages/dashboard.js",
-                                                        lineNumber: 110,
+                                                        lineNumber: 114,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/pages/dashboard.js",
-                                                lineNumber: 108,
+                                                lineNumber: 112,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/pages/dashboard.js",
-                                        lineNumber: 95,
+                                        lineNumber: 99,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/pages/dashboard.js",
-                                lineNumber: 93,
+                                lineNumber: 97,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/pages/dashboard.js",
-                        lineNumber: 59,
+                        lineNumber: 63,
                         columnNumber: 9
                     }, this)
                 ]
