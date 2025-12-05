@@ -11,6 +11,9 @@ self.__BUILD_MANIFEST = {
   "/dashboard": [
     "static/chunks/pages/dashboard.js"
   ],
+  "/history": [
+    "static/chunks/pages/history.js"
+  ],
   "/signin": [
     "static/chunks/pages/signin.js"
   ],
