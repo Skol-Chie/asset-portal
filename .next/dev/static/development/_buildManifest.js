@@ -2,6 +2,15 @@ self.__BUILD_MANIFEST = {
   "/": [
     "static/chunks/pages/index.js"
   ],
+  "/_error": [
+    "static/chunks/pages/_error.js"
+  ],
+  "/calendar": [
+    "static/chunks/pages/calendar.js"
+  ],
+  "/dashboard": [
+    "static/chunks/pages/dashboard.js"
+  ],
   "/signin": [
     "static/chunks/pages/signin.js"
   ],

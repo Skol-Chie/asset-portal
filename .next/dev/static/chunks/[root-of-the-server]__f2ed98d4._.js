@@ -471,6 +471,11 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react/jsx-dev-runtime.js [client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$head$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/head.js [client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$router$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/router.js [client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react/index.js [client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+;
 ;
 ;
 function Signin() {
@@ -499,12 +504,12 @@ function Signin() {
         `
                 }, void 0, false, {
                     fileName: "[project]/pages/signin.js",
-                    lineNumber: 7,
+                    lineNumber: 11,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/pages/signin.js",
-                lineNumber: 6,
+                lineNumber: 10,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -518,18 +523,6 @@ function Signin() {
                     padding: 0
                 },
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                        src: "/anchor-university.jpg",
-                        alt: "Anchor University",
-                        className: "signin-bg",
-                        style: {
-                            display: 'none'
-                        }
-                    }, void 0, false, {
-                        fileName: "[project]/pages/signin.js",
-                        lineNumber: 29,
-                        columnNumber: 7
-                    }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         style: {
                             flex: 1,
@@ -539,7 +532,6 @@ function Signin() {
                             minWidth: 0
                         },
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "signin-form",
                             style: {
                                 width: 520,
                                 background: 'linear-gradient(135deg, #f5f7fa 0%, #e3e8ee 100%)',
@@ -569,14 +561,14 @@ function Signin() {
                                             children: "👋"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 32,
-                                            columnNumber: 88
+                                            lineNumber: 47,
+                                            columnNumber: 90
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 32,
-                                    columnNumber: 11
+                                    lineNumber: 47,
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     style: {
@@ -588,147 +580,20 @@ function Signin() {
                                         "Today is a new day. It's your day. You shape it.",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 33,
-                                            columnNumber: 120
+                                            lineNumber: 48,
+                                            columnNumber: 122
                                         }, this),
                                         "Sign in to start managing your projects."
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 33,
-                                    columnNumber: 11
+                                    lineNumber: 48,
+                                    columnNumber: 13
                                 }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                fontWeight: 600,
-                                                marginBottom: 6,
-                                                display: 'block',
-                                                fontSize: 16,
-                                                color: '#1976d2'
-                                            },
-                                            children: "Email"
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 35,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "email",
-                                            placeholder: "bursary.staff@aul.edu.ng",
-                                            style: {
-                                                width: '100%',
-                                                marginBottom: 16,
-                                                padding: '12px 14px',
-                                                borderRadius: 8,
-                                                border: '1.5px solid #d3d3d3',
-                                                fontSize: 16,
-                                                background: '#f7f9fa',
-                                                boxShadow: '0 1px 4px rgba(25,118,210,0.04)',
-                                                outline: 'none',
-                                                transition: 'border 0.2s'
-                                            },
-                                            onFocus: (e)=>e.currentTarget.style.border = '1.5px solid #1976d2',
-                                            onBlur: (e)=>e.currentTarget.style.border = '1.5px solid #d3d3d3'
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 36,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                            style: {
-                                                fontWeight: 600,
-                                                marginBottom: 6,
-                                                display: 'block',
-                                                fontSize: 16,
-                                                color: '#1976d2'
-                                            },
-                                            children: "Password"
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 51,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                            type: "password",
-                                            placeholder: "At least 8 characters",
-                                            style: {
-                                                width: '100%',
-                                                marginBottom: 16,
-                                                padding: '12px 14px',
-                                                borderRadius: 8,
-                                                border: '1.5px solid #d3d3d3',
-                                                fontSize: 16,
-                                                background: '#f7f9fa',
-                                                boxShadow: '0 1px 4px rgba(25,118,210,0.04)',
-                                                outline: 'none',
-                                                transition: 'border 0.2s'
-                                            },
-                                            onFocus: (e)=>e.currentTarget.style.border = '1.5px solid #1976d2',
-                                            onBlur: (e)=>e.currentTarget.style.border = '1.5px solid #d3d3d3'
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 52,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            style: {
-                                                textAlign: 'right',
-                                                marginBottom: 24
-                                            },
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                href: "#",
-                                                style: {
-                                                    fontSize: 13,
-                                                    color: '#1976d2',
-                                                    textDecoration: 'underline',
-                                                    fontWeight: 500,
-                                                    transition: 'color 0.2s',
-                                                    cursor: 'pointer'
-                                                },
-                                                onMouseOver: (e)=>e.currentTarget.style.color = '#0d47a1',
-                                                onMouseOut: (e)=>e.currentTarget.style.color = '#1976d2',
-                                                children: "Forgot Password?"
-                                            }, void 0, false, {
-                                                fileName: "[project]/pages/signin.js",
-                                                lineNumber: 68,
-                                                columnNumber: 15
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 67,
-                                            columnNumber: 13
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                            type: "submit",
-                                            style: {
-                                                width: '100%',
-                                                background: 'linear-gradient(90deg, #1976d2 0%, #1a2c38 100%)',
-                                                color: '#fff',
-                                                padding: '14px 0',
-                                                borderRadius: 8,
-                                                border: 'none',
-                                                fontWeight: 700,
-                                                fontSize: 18,
-                                                marginTop: 8,
-                                                cursor: 'pointer',
-                                                boxShadow: '0 2px 8px rgba(25,118,210,0.10)',
-                                                transition: 'background 0.2s'
-                                            },
-                                            onMouseOver: (e)=>e.currentTarget.style.background = 'linear-gradient(90deg, #1565c0 0%, #29465b 100%)',
-                                            onMouseOut: (e)=>e.currentTarget.style.background = 'linear-gradient(90deg, #1976d2 0%, #1a2c38 100%)',
-                                            children: "Sign in"
-                                        }, void 0, false, {
-                                            fileName: "[project]/pages/signin.js",
-                                            lineNumber: 84,
-                                            columnNumber: 13
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SigninForm, {}, void 0, false, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 34,
-                                    columnNumber: 11
+                                    lineNumber: 49,
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     style: {
@@ -745,8 +610,8 @@ function Signin() {
                                             }
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 107,
-                                            columnNumber: 13
+                                            lineNumber: 51,
+                                            columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             style: {
@@ -757,8 +622,8 @@ function Signin() {
                                             children: "Or"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 108,
-                                            columnNumber: 13
+                                            lineNumber: 52,
+                                            columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             style: {
@@ -768,14 +633,14 @@ function Signin() {
                                             }
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 109,
-                                            columnNumber: 13
+                                            lineNumber: 53,
+                                            columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 106,
-                                    columnNumber: 11
+                                    lineNumber: 50,
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     style: {
@@ -818,8 +683,8 @@ function Signin() {
                                             }
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 139,
-                                            columnNumber: 13
+                                            lineNumber: 83,
+                                            columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             style: {
@@ -831,14 +696,14 @@ function Signin() {
                                             children: "Sign in with Google"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 140,
-                                            columnNumber: 13
+                                            lineNumber: 84,
+                                            columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 111,
-                                    columnNumber: 11
+                                    lineNumber: 55,
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     style: {
@@ -855,8 +720,8 @@ function Signin() {
                                             children: "Don't have an account?"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 143,
-                                            columnNumber: 13
+                                            lineNumber: 87,
+                                            columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                             href: "/signup",
@@ -885,8 +750,8 @@ function Signin() {
                                             children: "Sign up here"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 146,
-                                            columnNumber: 13
+                                            lineNumber: 90,
+                                            columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             style: {
@@ -897,14 +762,14 @@ function Signin() {
                                             children: "If you don't have an account, just click the button above to sign up and get started!"
                                         }, void 0, false, {
                                             fileName: "[project]/pages/signin.js",
-                                            lineNumber: 173,
-                                            columnNumber: 13
+                                            lineNumber: 117,
+                                            columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 142,
-                                    columnNumber: 11
+                                    lineNumber: 86,
+                                    columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     style: {
@@ -917,22 +782,21 @@ function Signin() {
                                     children: "© 2025 ALL RIGHTS RESERVED"
                                 }, void 0, false, {
                                     fileName: "[project]/pages/signin.js",
-                                    lineNumber: 177,
-                                    columnNumber: 11
+                                    lineNumber: 121,
+                                    columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/pages/signin.js",
-                            lineNumber: 31,
-                            columnNumber: 9
+                            lineNumber: 33,
+                            columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/pages/signin.js",
-                        lineNumber: 30,
-                        columnNumber: 7
+                        lineNumber: 32,
+                        columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "signin-image",
                         style: {
                             flex: 1,
                             display: 'flex',
@@ -946,14 +810,14 @@ function Signin() {
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             style: {
                                 width: 520,
+                                height: 600,
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 borderRadius: 16,
                                 overflow: 'hidden',
                                 boxShadow: '0 2px 16px rgba(0,0,0,0.09)',
-                                marginLeft: '20px',
-                                height: '100%'
+                                marginLeft: '20px'
                             },
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                 src: "/anchor-university.jpg",
@@ -966,31 +830,204 @@ function Signin() {
                                 }
                             }, void 0, false, {
                                 fileName: "[project]/pages/signin.js",
-                                lineNumber: 184,
-                                columnNumber: 11
+                                lineNumber: 128,
+                                columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/pages/signin.js",
-                            lineNumber: 183,
-                            columnNumber: 9
+                            lineNumber: 127,
+                            columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/pages/signin.js",
-                        lineNumber: 182,
-                        columnNumber: 7
+                        lineNumber: 126,
+                        columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/pages/signin.js",
-                lineNumber: 27,
+                lineNumber: 31,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true);
 }
 _c = Signin;
-var _c;
+function SigninForm() {
+    _s();
+    const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$router$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useRouter"])();
+    const [email, setEmail] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [password, setPassword] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useState"])('');
+    const [error, setError] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$index$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useState"])('');
+    function handleSubmit(e) {
+        e.preventDefault();
+        // Demo credentials
+        if (email === 'demo@aul.edu.ng' && password === 'demo1234') {
+            router.push('/dashboard');
+        } else {
+            setError('Invalid email or password.');
+        }
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+        onSubmit: handleSubmit,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                style: {
+                    fontWeight: 600,
+                    marginBottom: 6,
+                    display: 'block',
+                    fontSize: 16,
+                    color: '#1976d2'
+                },
+                children: "Email"
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 154,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                type: "email",
+                placeholder: "Enter your email",
+                value: email,
+                onChange: (e)=>setEmail(e.target.value),
+                style: {
+                    width: '100%',
+                    marginBottom: 16,
+                    padding: '12px 14px',
+                    borderRadius: 8,
+                    border: '1.5px solid #d3d3d3',
+                    fontSize: 16,
+                    background: '#f7f9fa',
+                    boxShadow: '0 1px 4px rgba(25,118,210,0.04)',
+                    outline: 'none',
+                    transition: 'border 0.2s'
+                },
+                onFocus: (e)=>e.currentTarget.style.border = '1.5px solid #1976d2',
+                onBlur: (e)=>e.currentTarget.style.border = '1.5px solid #d3d3d3'
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 155,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                style: {
+                    fontWeight: 600,
+                    marginBottom: 6,
+                    display: 'block',
+                    fontSize: 16,
+                    color: '#1976d2'
+                },
+                children: "Password"
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 175,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                type: "password",
+                placeholder: "Enter your password",
+                value: password,
+                onChange: (e)=>setPassword(e.target.value),
+                style: {
+                    width: '100%',
+                    marginBottom: 16,
+                    padding: '12px 14px',
+                    borderRadius: 8,
+                    border: '1.5px solid #d3d3d3',
+                    fontSize: 16,
+                    background: '#f7f9fa',
+                    boxShadow: '0 1px 4px rgba(25,118,210,0.04)',
+                    outline: 'none',
+                    transition: 'border 0.2s'
+                },
+                onFocus: (e)=>e.currentTarget.style.border = '1.5px solid #1976d2',
+                onBlur: (e)=>e.currentTarget.style.border = '1.5px solid #d3d3d3'
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 176,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    textAlign: 'right',
+                    marginBottom: 24
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    href: "#",
+                    style: {
+                        fontSize: 13,
+                        color: '#1976d2',
+                        textDecoration: 'underline',
+                        fontWeight: 500,
+                        transition: 'color 0.2s',
+                        cursor: 'pointer'
+                    },
+                    onMouseOver: (e)=>e.currentTarget.style.color = '#0d47a1',
+                    onMouseOut: (e)=>e.currentTarget.style.color = '#1976d2',
+                    children: "Forgot Password?"
+                }, void 0, false, {
+                    fileName: "[project]/pages/signin.js",
+                    lineNumber: 197,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 196,
+                columnNumber: 7
+            }, this),
+            error && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                style: {
+                    color: '#f04438',
+                    marginBottom: 12,
+                    fontSize: 15,
+                    textAlign: 'center'
+                },
+                children: error
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 213,
+                columnNumber: 17
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                type: "submit",
+                style: {
+                    width: '100%',
+                    background: 'linear-gradient(90deg, #1976d2 0%, #1a2c38 100%)',
+                    color: '#fff',
+                    padding: '14px 0',
+                    borderRadius: 8,
+                    border: 'none',
+                    fontWeight: 700,
+                    fontSize: 18,
+                    marginTop: 8,
+                    cursor: 'pointer',
+                    boxShadow: '0 2px 8px rgba(25,118,210,0.10)',
+                    transition: 'background 0.2s'
+                },
+                onMouseOver: (e)=>e.currentTarget.style.background = 'linear-gradient(90deg, #1565c0 0%, #29465b 100%)',
+                onMouseOut: (e)=>e.currentTarget.style.background = 'linear-gradient(90deg, #1976d2 0%, #1a2c38 100%)',
+                children: "Sign in"
+            }, void 0, false, {
+                fileName: "[project]/pages/signin.js",
+                lineNumber: 214,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/pages/signin.js",
+        lineNumber: 153,
+        columnNumber: 5
+    }, this);
+}
+_s(SigninForm, "+lKicfYUJDOkcWSjeVyJJI3Dn3Q=", false, function() {
+    return [
+        __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$router$2e$js__$5b$client$5d$__$28$ecmascript$29$__["useRouter"]
+    ];
+});
+_c1 = SigninForm;
+var _c, _c1;
 __turbopack_context__.k.register(_c, "Signin");
+__turbopack_context__.k.register(_c1, "SigninForm");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }

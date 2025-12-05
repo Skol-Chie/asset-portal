@@ -2,6 +2,9 @@
   "/": "pages/index.js",
   "/_app": "pages/_app.js",
   "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/calendar": "pages/calendar.js",
+  "/dashboard": "pages/dashboard.js",
   "/signin": "pages/signin.js",
   "/signup": "pages/signup.js"
 }

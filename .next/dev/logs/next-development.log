@@ -1,21 +1,107 @@
-[00:00:03.375] Server  LOG      ✓ Ready in 2.2s
-[00:00:17.893] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
+[00:00:06.230] Server  LOG      ✓ Ready in 4.7s
+[00:00:10.892] Server  LOG      ○ Compiling / ...
+[00:00:25.619] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
 See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
-[00:00:18.495] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
+[00:00:26.817] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
 See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
-[00:04:49.157] Server  LOG      ✓ Compiled in 47ms
-[00:09:00.495] Server  LOG      ✓ Compiled in 148ms
-[00:13:02.201] Server  LOG      ✓ Compiled in 64ms
-[00:14:18.748] Server  LOG      ✓ Compiled in 26ms
-[00:15:27.489] Server  LOG      ✓ Compiled in 47ms
-[00:16:00.506] Server  LOG      ✓ Compiled in 86ms
-[00:16:12.782] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
+[00:05:16.430] Server  LOG      ✓ Compiled in 746ms
+[00:05:16.811] Browser LOG     Refreshing page data due to server-side change
+[00:05:19.612] Browser ERROR   ./pages/signin.js:52:13
+Parsing ecmascript source code failed
+  50 |
+  51 |           function SigninForm() {
+> 52 |             const router = useRouter();
+     |             ^^^^^
+  53 |             const [email, setEmail] = useState('');
+  54 |             const [password, setPassword] = useState('');
+  55 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:05:19.612] Browser ERROR   ./pages/signin.js:52:13
+Parsing ecmascript source code failed
+  50 |
+  51 |           function SigninForm() {
+> 52 |             const router = useRouter();
+     |             ^^^^^
+  53 |             const [email, setEmail] = useState('');
+  54 |             const [password, setPassword] = useState('');
+  55 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:05:55.001] Browser ERROR   ./pages/signin.js:52:13
+Parsing ecmascript source code failed
+  50 |
+  51 |           function SigninForm() {
+> 52 |             const router = useRouter();
+     |             ^^^^^
+  53 |             const [email, setEmail] = useState('');
+  54 |             const [password, setPassword] = useState('');
+  55 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:05:57.287] Browser ERROR   ./pages/signin.js:52:13
+Parsing ecmascript source code failed
+  50 |
+  51 |           function SigninForm() {
+> 52 |             const router = useRouter();
+     |             ^^^^^
+  53 |             const [email, setEmail] = useState('');
+  54 |             const [password, setPassword] = useState('');
+  55 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:14:41.132] Browser ERROR   ./pages/signin.js:50:13
+Parsing ecmascript source code failed
+  48 |           <SigninForm />
+  49 |           function SigninForm() {
+> 50 |             const router = useRouter();
+     |             ^^^^^
+  51 |             const [email, setEmail] = useState('');
+  52 |             const [password, setPassword] = useState('');
+  53 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:14:50.876] Browser ERROR   ./pages/signin.js:50:13
+Parsing ecmascript source code failed
+  48 |           <SigninForm />
+  49 |           function SigninForm() {
+> 50 |             const router = useRouter();
+     |             ^^^^^
+  51 |             const [email, setEmail] = useState('');
+  52 |             const [password, setPassword] = useState('');
+  53 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:14:57.878] Browser ERROR   ./pages/signin.js:50:13
+Parsing ecmascript source code failed
+  48 |           <SigninForm />
+  49 |           function SigninForm() {
+> 50 |             const router = useRouter();
+     |             ^^^^^
+  51 |             const [email, setEmail] = useState('');
+  52 |             const [password, setPassword] = useState('');
+  53 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:15:03.859] Browser ERROR   ./pages/signin.js:50:13
+Parsing ecmascript source code failed
+  48 |           <SigninForm />
+  49 |           function SigninForm() {
+> 50 |             const router = useRouter();
+     |             ^^^^^
+  51 |             const [email, setEmail] = useState('');
+  52 |             const [password, setPassword] = useState('');
+  53 |             const [error, setError] = useState('');
+
+Expected '</', got 'const'
+[00:24:09.819] Server  LOG      ✓ Compiled in 5.9s
+[00:24:19.005] Browser LOG     Refreshing page data due to server-side change
+[00:25:40.486] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
 See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
-[00:30:27.149] Server  LOG      ✓ Compiled in 450ms
-[00:33:05.858] Server  LOG      ✓ Compiled in 151ms
-[00:33:21.128] Server  LOG      ✓ Compiled in 257ms
-[00:36:43.462] Server  LOG      ✓ Compiled in 42ms
-[00:39:31.084] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"). Use Document instead. 
+[00:25:52.158] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
 See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
-[00:39:34.875] Server  LOG      ✓ Compiled in 87ms
-[01:34:17.145] Server  LOG      ✓ Compiled in 46ms
+[00:25:55.722] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[00:26:00.329] Server  LOG      ○ Compiling /calendar ...
+[00:26:02.955] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
