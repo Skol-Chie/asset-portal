@@ -140,3 +140,26 @@ React will try to recreate this component tree from scratch using the error boun
 [02:09:49.605] Server  ERROR   C:\Users\dell\OneDrive\Desktop\SKOLCODES\asset-portal\.next\dev\server\chunks\ssr\[root-of-the-server]__20880705._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
 [02:09:49.655] Server  ERROR    ⨯ ReferenceError: Head is not defined
 [02:09:54.121] Browser ERROR   uncaughtError: ReferenceError: Head is not defined
+[02:17:23.514] Server  ERROR   C:\Users\dell\OneDrive\Desktop\SKOLCODES\asset-portal\.next\dev\server\chunks\ssr\[root-of-the-server]__20880705._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:17:23.524] Server  ERROR   ReferenceError: Head is not defined
+[02:17:23.528] Server  ERROR   C:\Users\dell\OneDrive\Desktop\SKOLCODES\asset-portal\.next\dev\server\chunks\ssr\[root-of-the-server]__20880705._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:17:23.536] Server  ERROR    ⨯ ReferenceError: Head is not defined
+[02:17:23.542] Server  ERROR   C:\Users\dell\OneDrive\Desktop\SKOLCODES\asset-portal\.next\dev\server\chunks\ssr\[root-of-the-server]__20880705._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[02:17:23.552] Server  ERROR    ⨯ ReferenceError: Head is not defined
+[02:17:23.957] Browser ERROR   uncaughtError: ReferenceError: Head is not defined
+[02:18:48.541] Server  LOG      ✓ Compiled in 1103ms
+[02:18:52.554] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[02:18:53.835] Server  WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
+[02:18:53.951] Server  ERROR   `legacyBehavior` is deprecated and will be removed in a future release. A codemod is available to upgrade your components:
+
+npx @next/codemod@latest new-link .
+
+Learn more: https://nextjs.org/docs/app/building-your-application/upgrading/codemods#remove-a-tags-from-link-components
+[02:19:33.164] Browser ERROR   `legacyBehavior` is deprecated and will be removed in a future release. A codemod is available to upgrade your components:
+
+npx @next/codemod@latest new-link .
+
+Learn more: https://nextjs.org/docs/app/building-your-application/upgrading/codemods#remove-a-tags-from-link-components
+[02:19:33.164] Browser WARN    Do not add stylesheets using next/head (see <link rel="stylesheet"> tag with href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"). Use Document instead. 
+See more info here: https://nextjs.org/docs/messages/no-stylesheets-in-head-component
